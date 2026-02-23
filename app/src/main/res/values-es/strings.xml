@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Asistente de cocina</string>
+    <string name="breakfast">Desayuno</string>
+    <string name="lunch">Almuerzo</string>
+    <string name="dinner">Cena</string>
+    <string name="ingredients">Ingredientes</string>
+    <string name="steps">Pasos</string>
+    <string name="change_language">Cambiar idioma</string>
+    <string name="english">Inglés</string>
+    <string name="russian">Ruso</string>
+    <string name="spanish">Español</string>
+
+    <string name="app_description">¡Bienvenido a Asistente de cocina! Selecciona una categoría de comida para ver recetas.</string>
+
+    <string name="recipe_1_title">Tortilla</string>
+    <string name="recipe_1_ingredients">Huevos, leche, sal, mantequilla</string>
+    <string name="recipe_1_steps">1. Batir huevos con leche.</string>
+    <string name="recipe_1_steps2">2. Verter en sartén.</string>
+    <string name="recipe_1_steps3">3. Cocinar 5 minutos.</string>
+
+    <string name="recipe_2_title">Sopa de pollo</string>
+    <string name="recipe_2_ingredients">Pollo, patatas, zanahorias, cebolla, sal</string>
+    <string name="recipe_2_steps">1. Hervir pollo.</string>
+    <string name="recipe_2_steps2">2. Añadir verduras picadas.</string>
+    <string name="recipe_2_steps3">3. Cocinar hasta que estén tiernas.</string>
+
+    <string name="recipe_3_title">Espaguetis a la carbonara</string>
+    <string name="recipe_3_ingredients">Espaguetis, huevos, tocino, parmesano, pimienta</string>
+    <string name="recipe_3_steps">1. Cocer espaguetis.</string>
+    <string name="recipe_3_steps2">2. Freír tocino.</string>
+    <string name="recipe_3_steps3">3. Mezclar huevos con queso, combinar con pasta.</string>
+</resources>

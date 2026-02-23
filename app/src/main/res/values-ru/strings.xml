@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Кулинарный помощник</string>
+    <string name="breakfast">Завтрак</string>
+    <string name="lunch">Обед</string>
+    <string name="dinner">Ужин</string>
+    <string name="ingredients">Ингредиенты</string>
+    <string name="steps">Шаги</string>
+    <string name="change_language">Сменить язык</string>
+    <string name="english">Английский</string>
+    <string name="russian">Русский</string>
+    <string name="spanish">Испанский</string>
+
+    <string name="app_description">Добро пожаловать в Кулинарный помощник! Выберите категорию блюда, чтобы увидеть рецепты.</string>
+    <string name="recipe_1_title">Омлет</string>
+    <string name="recipe_1_ingredients">Яйца, молоко, соль, масло</string>
+    <string name="recipe_1_steps">1. Взбейте яйца с молоком.</string>
+    <string name="recipe_1_steps2">2. Вылейте на сковороду.</string>
+    <string name="recipe_1_steps3">3. Готовьте 5 минут.</string>
+
+    <string name="recipe_2_title">Куриный суп</string>
+    <string name="recipe_2_ingredients">Курица, картофель, морковь, лук, соль</string>
+    <string name="recipe_2_steps">1. Сварите курицу.</string>
+    <string name="recipe_2_steps2">2. Добавьте нарезанные овощи.</string>
+    <string name="recipe_2_steps3">3. Варите до готовности.</string>
+
+    <string name="recipe_3_title">Спагетти карбонара</string>
+    <string name="recipe_3_ingredients">Спагетти, яйца, бекон, пармезан, перец</string>
+    <string name="recipe_3_steps">1. Сварите спагетти.</string>
+    <string name="recipe_3_steps2">2. Обжарьте бекон.</string>
+    <string name="recipe_3_steps3">3. Смешайте яйца с сыром, соедините с пастой.</string>
+</resources>

@@ -1,0 +1,32 @@
+<resources>
+
+    <string name="app_name">Cooking Assistant</string>
+    <string name="breakfast">Breakfast</string>
+    <string name="lunch">Lunch</string>
+    <string name="dinner">Dinner</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="steps">Steps</string>
+    <string name="change_language">Change language</string>
+    <string name="english">English</string>
+    <string name="russian">Russian</string>
+    <string name="spanish">Spanish</string>
+
+    <string name="app_description">Welcome to Cooking Assistant! Select a meal category to see recipes.</string>
+    <string name="recipe_1_title">Omelette</string>
+    <string name="recipe_1_ingredients">Eggs, milk, salt, butter</string>
+    <string name="recipe_1_steps">1. Beat eggs with milk.</string>
+    <string name="recipe_1_steps2">2. Pour into frying pan.</string>
+    <string name="recipe_1_steps3">3. Cook for 5 minutes.</string>
+
+    <string name="recipe_2_title">Chicken Soup</string>
+    <string name="recipe_2_ingredients">Chicken, potatoes, carrots, onion, salt</string>
+    <string name="recipe_2_steps">1. Boil chicken.</string>
+    <string name="recipe_2_steps2">2. Add chopped vegetables.</string>
+    <string name="recipe_2_steps3">3. Cook until tender.</string>
+
+    <string name="recipe_3_title">Spaghetti Carbonara</string>
+    <string name="recipe_3_ingredients">Spaghetti, eggs, bacon, parmesan, pepper</string>
+    <string name="recipe_3_steps">1. Cook spaghetti.</string>
+    <string name="recipe_3_steps2">2. Fry bacon.</string>
+    <string name="recipe_3_steps3">3. Mix eggs with cheese, combine with pasta.</string>
+</resources>
