@@ -1,6 +1,7 @@
 package com.example.localization;
 
 import android.app.AlertDialog;
+import android.media.MediaPlayer;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -19,6 +20,7 @@ public class MainActivity extends BaseActivity {
     private TextView tvDescription;
     private RecipeAdapter adapter;
     private List<Recipe> allRecipes;
+    private MediaPlayer startSound;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -65,6 +67,21 @@ public class MainActivity extends BaseActivity {
         btnLunch.setOnClickListener(categoryListener);
         btnDinner.setOnClickListener(categoryListener);
         btnChangeLanguage.setOnClickListener(v -> showLanguageDialog());
+
+        playStartupSound();
+    }
+
+    private void playStartupSound() {
+        if (startSound == null) {
+            startSound = MediaPlayer.create(this, R.raw.startup_sound);
+            if (startSound != null) {
+                startSound.setOnCompletionListener(mp -> {
+                    mp.release();
+                    startSound = null;
+                });
+                startSound.start();
+            }
+        }
     }
 
     private void filterRecipes(String category) {
@@ -89,5 +106,14 @@ public class MainActivity extends BaseActivity {
                     recreate();
                 })
                 .show();
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        if (startSound != null) {
+            startSound.release();
+            startSound = null;
+        }
     }
 }

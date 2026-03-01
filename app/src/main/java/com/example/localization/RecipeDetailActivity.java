@@ -1,11 +1,21 @@
 package com.example.localization;
 
+import android.media.MediaPlayer;
+import android.net.Uri;
 import android.os.Bundle;
 import android.view.MenuItem;
+import android.view.View;
+import android.widget.Button;
 import android.widget.LinearLayout;
+import android.widget.MediaController;
 import android.widget.TextView;
+import android.widget.VideoView;
 
 public class RecipeDetailActivity extends BaseActivity {
+
+    private MediaPlayer voicePlayer;
+    private VideoView videoView;
+    private Button btnSpeak;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -38,6 +48,58 @@ public class RecipeDetailActivity extends BaseActivity {
                 stepsContainer.addView(stepView);
             }
         }
+
+        videoView = findViewById(R.id.videoView);
+        btnSpeak = findViewById(R.id.btnSpeakRecipe);
+
+
+        if (titleResId == R.string.recipe_1_title) {
+            setupVideo();
+            setupVoiceButton();
+        } else {
+            videoView.setVisibility(View.GONE);
+            btnSpeak.setVisibility(View.GONE);
+        }
+    }
+
+    private void setupVideo() {
+        videoView.setVisibility(View.VISIBLE);
+        Uri videoUri = Uri.parse("android.resource://" + getPackageName() + "/" + R.raw.recipe_1_video);
+        videoView.setVideoURI(videoUri);
+
+        MediaController mediaController = new MediaController(this);
+        videoView.setMediaController(mediaController);
+        mediaController.setMediaPlayer(videoView);
+
+    }
+
+    private void setupVoiceButton() {
+        btnSpeak.setVisibility(View.VISIBLE);
+        btnSpeak.setOnClickListener(v -> playRecipeVoice());
+    }
+
+    private void playRecipeVoice() {
+        String language = LocaleHelper.getLanguage(this);
+        String resourceName = "recipe_1_voice_" + language;
+        int resId = getResources().getIdentifier(resourceName, "raw", getPackageName());
+
+        if (resId == 0) {
+            resId = getResources().getIdentifier("recipe_1_voice_en", "raw", getPackageName());
+        }
+
+        if (resId != 0) {
+            if (voicePlayer != null) {
+                voicePlayer.release();
+            }
+            voicePlayer = MediaPlayer.create(this, resId);
+            if (voicePlayer != null) {
+                voicePlayer.setOnCompletionListener(mp -> {
+                    mp.release();
+                    voicePlayer = null;
+                });
+                voicePlayer.start();
+            }
+        }
     }
 
     @Override
@@ -47,5 +109,17 @@ public class RecipeDetailActivity extends BaseActivity {
             return true;
         }
         return super.onOptionsItemSelected(item);
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        if (videoView != null && videoView.isPlaying()) {
+            videoView.stopPlayback();
+        }
+        if (voicePlayer != null) {
+            voicePlayer.release();
+            voicePlayer = null;
+        }
     }
 }

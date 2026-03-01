@@ -28,4 +28,6 @@
     <string name="recipe_3_steps">1. Сварите спагетти.</string>
     <string name="recipe_3_steps2">2. Обжарьте бекон.</string>
     <string name="recipe_3_steps3">3. Смешайте яйца с сыром, соедините с пастой.</string>
+
+    <string name="speak_recipe">🔊 Озвучить рецепт</string>
 </resources>

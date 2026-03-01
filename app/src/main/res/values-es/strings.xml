@@ -29,4 +29,6 @@
     <string name="recipe_3_steps">1. Cocer espaguetis.</string>
     <string name="recipe_3_steps2">2. Freír tocino.</string>
     <string name="recipe_3_steps3">3. Mezclar huevos con queso, combinar con pasta.</string>
+
+    <string name="speak_recipe">🔊 Rödd uppskrift</string>
 </resources>

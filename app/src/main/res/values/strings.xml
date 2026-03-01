@@ -29,4 +29,6 @@
     <string name="recipe_3_steps">1. Cook spaghetti.</string>
     <string name="recipe_3_steps2">2. Fry bacon.</string>
     <string name="recipe_3_steps3">3. Mix eggs with cheese, combine with pasta.</string>
+
+    <string name="speak_recipe">🔊 Voice the recipe</string>
 </resources>

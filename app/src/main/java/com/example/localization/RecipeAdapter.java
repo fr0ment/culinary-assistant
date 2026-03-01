@@ -2,6 +2,7 @@ package com.example.localization;
 
 import android.content.Context;
 import android.content.Intent;
+import android.media.MediaPlayer;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -57,6 +58,12 @@ public class RecipeAdapter extends RecyclerView.Adapter<RecipeAdapter.ViewHolder
         holder.tvCategory.setText(categoryResId);
 
         holder.itemView.setOnClickListener(v -> {
+            MediaPlayer clickSound = MediaPlayer.create(context, R.raw.click_sound);
+            if (clickSound != null) {   // проверка на null
+                clickSound.setOnCompletionListener(mp -> mp.release());
+                clickSound.start();
+            }
+
             Intent intent = new Intent(context, RecipeDetailActivity.class);
             intent.putExtra("titleResId", recipe.getTitleResId());
             intent.putExtra("ingredientsResId", recipe.getIngredientsResId());
