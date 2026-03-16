@@ -31,4 +31,16 @@
     <string name="recipe_3_steps3">3. Mezclar huevos con queso, combinar con pasta.</string>
 
     <string name="speak_recipe">🔊 Rödd uppskrift</string>
+
+    <string name="timer_cook">Cocción</string>
+    <string name="timer_rest">Descanso</string>
+    <string name="timer_boil">cocimiento</string>
+
+    <string name="timer_start">Iniciar</string>
+    <string name="timer_pause">Pausa</string>
+    <string name="timer_reset">Reiniciar</string>
+    <string name="timer_set_time">Establecer tiempo</string>
+    <string name="timer_set_title">Establecer tiempo (minutos)</string>
+    <string name="timer_ok">OK</string>
+    <string name="timer_cancel">Cancelar</string>
 </resources>

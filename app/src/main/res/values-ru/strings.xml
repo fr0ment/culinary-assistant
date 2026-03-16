@@ -30,4 +30,16 @@
     <string name="recipe_3_steps3">3. Смешайте яйца с сыром, соедините с пастой.</string>
 
     <string name="speak_recipe">🔊 Озвучить рецепт</string>
+
+    <string name="timer_cook">Готовка</string>
+    <string name="timer_rest">Отдых</string>
+    <string name="timer_boil">Варка</string>
+
+    <string name="timer_start">Старт</string>
+    <string name="timer_pause">Пауза</string>
+    <string name="timer_reset">Сброс</string>
+    <string name="timer_set_time">Установить время</string>
+    <string name="timer_set_title">Установить время (минуты)</string>
+    <string name="timer_ok">ОК</string>
+    <string name="timer_cancel">Отмена</string>
 </resources>

@@ -31,4 +31,16 @@
     <string name="recipe_3_steps3">3. Mix eggs with cheese, combine with pasta.</string>
 
     <string name="speak_recipe">🔊 Voice the recipe</string>
+
+    <string name="timer_cook">Cooking</string>
+    <string name="timer_rest">Rest</string>
+    <string name="timer_boil">Boiling</string>
+
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_reset">Reset</string>
+    <string name="timer_set_time">Set time</string>
+    <string name="timer_set_title">Set time (minutes)</string>
+    <string name="timer_ok">OK</string>
+    <string name="timer_cancel">Cancel</string>
 </resources>
